@@ -50,7 +50,7 @@ const Product_in_table = () => {
             </h1>
 
             <p className="text-gray-500 mt-1">
-              Manage your products
+              Manage your products?
             </p>
           </div>
 
