@@ -8,7 +8,7 @@ function Clone() {
       <header className="h-12 w-full px-8 bg-[#eef1ee] flex justify-between items-center">
 
         <h1 className="text-xl font-bold">
-          Web KO Name!!
+          Web KO Name
         </h1>
 
         <ul className="flex gap-8 list-none cursor-pointer">
