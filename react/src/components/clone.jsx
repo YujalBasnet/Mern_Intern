@@ -37,7 +37,7 @@ function Clone() {
       <section className="flex flex-col items-center">
 
         <p className="mt-10 px-2 text-base text-white bg-purple-600 border-2 border-black rounded-lg cursor-pointer hover:bg-[#6768a5]">
-          10000+ students already applied!!
+          10000+ students already applied!
         </p>
 
         <h1 className="text-white text-5xl font-bold mt-5">
