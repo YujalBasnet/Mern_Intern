@@ -89,7 +89,7 @@ const User_Api = () => {
                             <div className="flex gap-2">
                         
                                 <button className="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">
-                                    Edit
+                                    Edit?
                                     </button>
                         
                                 <button onClick={()=> handleDelete(user.id)} 
