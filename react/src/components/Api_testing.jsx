@@ -28,7 +28,7 @@ const Api_testing = () => {
   <div className="px-4 py-2">
     <button onClick={() => navigate("/user")}
             className="bg-black text-white px-7 py-7 rounded-lg cursor-pointer hover:bg-gray-800 transition ">
-            Click here to see the user!!
+            Wanna See Users?
         </button>
   </div>
 
