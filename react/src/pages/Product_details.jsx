@@ -27,7 +27,7 @@ const Product_details = () => {
     }, []);
 
     if (loading) {
-        return <h1 className= "text-6xl text-center" >Loading...</h1>;
+        return <h1 className= "text-6xl text-center" >Loading.....</h1>;
     }
 
     return (
