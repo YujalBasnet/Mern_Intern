@@ -56,7 +56,7 @@ const Product_in_table = () => {
 
           <Link to="/form">
             <button className="bg-green-500 hover:bg-green-600 text-white font-medium px-5 py-3 rounded-lg transition">
-              + Add Product
+               Add Product
             </button>
           </Link>
 
