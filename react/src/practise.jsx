@@ -34,7 +34,7 @@ function Practise() {
           </div>
 
           <div className="h-8 flex items-center gap-2 text-[12px] px-2 mb-1 rounded-md cursor-pointer bg-[#e83d69]">
-            <span>My Courses</span>
+            <span>My Course</span>
           </div>
 
           <div className="h-8 flex items-center gap-2 text-[12px] px-2 mb-1 rounded-md cursor-pointer">
