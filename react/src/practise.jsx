@@ -12,7 +12,7 @@ function Practise() {
         </h1>
 
         <ul className="flex list-none gap-14 ml-[410px] text-xs">
-          <li className="cursor-pointer">Courses</li>
+          <li className="cursor-pointer">Course</li>
           <li className="cursor-pointer">Community</li>
           <li className="cursor-pointer">Blog</li>
         </ul>
